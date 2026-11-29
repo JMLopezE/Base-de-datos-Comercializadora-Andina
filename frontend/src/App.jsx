@@ -2,6 +2,7 @@
 import { Routes, Route, NavLink } from 'react-router-dom';
 import './App.css';
 import Productos from './pages/productos/Productos';
+import ConsultaProductos from './pages/consultaProductos/ConsultaProductos';
 
 function Dashboard() {
   return (
@@ -83,6 +84,10 @@ function App() {
             Productos
           </NavLink>
 
+         <NavLink to="/consulta-productos" className="nav-link">
+          Consultar productos
+         </NavLink>
+
           <NavLink to="/pedidos" className="nav-link">
             Pedidos
           </NavLink>
@@ -109,6 +114,7 @@ function App() {
             <Route path="/productos" element={<Productos />} />
             <Route path="/pedidos" element={<Pedidos />} />
             <Route path="/reportes" element={<Reportes />} />
+            <Route path="/consulta-productos" element={<ConsultaProductos />} />
           </Routes>
         </section>
       </main>

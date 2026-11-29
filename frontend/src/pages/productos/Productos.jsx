@@ -1,5 +1,5 @@
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import FormularioProducto from "./components/FormularioProducto";
 import TablaProductos from "./components/TablaProductos";
 import "./Productos.css";
@@ -17,6 +17,15 @@ function Productos() {
 
   const [mensaje, setMensaje] = useState("");
 
+  // Cargar productos guardados en el navegador
+  useEffect(() => {
+    const productosGuardados = JSON.parse(
+      localStorage.getItem("productos") || "[]"
+    );
+
+    setProductos(productosGuardados);
+  }, []);
+
   const manejarCambio = (e) => {
     const { name, value } = e.target;
 
@@ -26,6 +35,7 @@ function Productos() {
     });
   };
 
+  // Registrar y guardar producto
   const registrarProducto = (e) => {
     e.preventDefault();
 
@@ -42,7 +52,14 @@ function Productos() {
       ...formulario
     };
 
-    setProductos([...productos, nuevoProducto]);
+    const nuevosProductos = [...productos, nuevoProducto];
+
+    setProductos(nuevosProductos);
+
+    localStorage.setItem(
+      "productos",
+      JSON.stringify(nuevosProductos)
+    );
 
     setFormulario({
       nombre: "",
@@ -55,8 +72,19 @@ function Productos() {
     setMensaje("¡Producto registrado correctamente!");
   };
 
+  // Eliminar producto y actualizar almacenamiento
   const eliminarProducto = (id) => {
-    setProductos(productos.filter((producto) => producto.id !== id));
+    const nuevosProductos = productos.filter(
+      (producto) => producto.id !== id
+    );
+
+    setProductos(nuevosProductos);
+
+    localStorage.setItem(
+      "productos",
+      JSON.stringify(nuevosProductos)
+    );
+
     setMensaje("Producto eliminado correctamente.");
   };
 

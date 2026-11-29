@@ -1,0 +1,26 @@
+
+.consulta-productos {
+  width: 100%;
+}
+
+.consulta-productos h2 {
+  color: #20364f;
+  font-weight: 700;
+}
+
+.consulta-productos .card {
+  border-radius: 12px;
+}
+
+.consulta-productos .card-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.consulta-productos .card-body {
+  padding: 20px;
+}
+
+.consulta-productos .form-control {
+  padding: 10px;
+}
