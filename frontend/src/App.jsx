@@ -1,11 +1,12 @@
 
 import { Routes, Route, NavLink } from 'react-router-dom';
 import './App.css';
+import Productos from './pages/productos/Productos';
 
 function Dashboard() {
   return (
     <>
-      <h2 className="mb-4"> Pantalla principal </h2>
+      <h2 className="mb-4">Pantalla principal</h2>
 
       <p className="text-secondary">
         Bienvenido al sistema de gestión de la Comercializadora Andina S.A.S.
@@ -54,10 +55,6 @@ function Dashboard() {
       </div>
     </>
   );
-}
-
-function Productos() {
-  return <h2>Gestión de productos</h2>;
 }
 
 function Pedidos() {

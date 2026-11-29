@@ -1,0 +1,47 @@
+
+.productos-page {
+  width: 100%;
+}
+
+.productos-header h2 {
+  color: #20364f;
+  font-weight: 700;
+}
+
+.productos-header p {
+  margin-bottom: 0;
+}
+
+.productos-page .card {
+  border: none;
+  border-radius: 12px;
+}
+
+.productos-page .card-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid #e9ecef;
+  border-radius: 12px 12px 0 0;
+}
+
+.productos-page .card-body {
+  padding: 20px;
+}
+
+.productos-page .form-control,
+.productos-page .form-select {
+  padding: 10px;
+}
+
+.productos-page .btn-primary {
+  background-color: #20364f;
+  border-color: #20364f;
+}
+
+.productos-page .btn-primary:hover {
+  background-color: #3d6287;
+  border-color: #3d6287;
+}
+
+.productos-page table {
+  margin-bottom: 0;
+}
