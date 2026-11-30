@@ -5,6 +5,7 @@ import Productos from './pages/productos/Productos';
 import ConsultaProductos from './pages/consultaProductos/ConsultaProductos';
 import ActualizarProductos from './pages/actualizarProductos/ActualizarProductos';
 import GestionPedidos from './pages/gestionPedidos/GestionPedidos';
+import Reportes from './pages/reportes/Reportes';
 
 function Dashboard() {
   return (
@@ -58,14 +59,6 @@ function Dashboard() {
       </div>
     </>
   );
-}
-
-function Pedidos() {
-  return <h2>Gestión de pedidos</h2>;
-}
-
-function Reportes() {
-  return <h2>Reportes y estadísticas</h2>;
 }
 
 function App() {
