@@ -1,105 +1,89 @@
 # Comercializadora Andina S.A.S.
 
-### Sistema web para la gestión de inventarios y pedidos
-
 ## Descripción del proyecto
 
-Comercializadora Andina S.A.S. es un proyecto de desarrollo de software que tiene como propósito construir una aplicación web para facilitar la administración de inventarios, productos, ventas y pedidos de una empresa dedicada a la distribución de útiles escolares y artículos de papelería al por mayor y al detal.
+Comercializadora Andina S.A.S. es una aplicación web desarrollada para facilitar la administración de productos, el control de inventario y la gestión de pedidos de una empresa comercializadora.
 
-La aplicación busca centralizar la información comercial, optimizar los procesos administrativos y permitir que los usuarios consulten información actualizada de manera rápida, organizada y segura.
+El sistema permite organizar la información y realizar diferentes operaciones mediante una interfaz sencilla y amigable.
 
-Este proyecto se desarrolla como parte de la asignatura **Electiva – Desarrollo de Aplicaciones Web** de la Corporación Universitaria Iberoamericana.
+## Objetivo
 
-## Objetivo general
-
-Desarrollar una aplicación web que permita gestionar de manera centralizada los productos, inventarios y pedidos de la Comercializadora Andina S.A.S., mejorando el control de la información y facilitando la toma de decisiones.
-
-## Funcionalidades del sistema
-
-El sistema contempla los siguientes módulos:
-
-- **Autenticación de usuarios:** acceso al sistema según los roles y permisos asignados.
-- **Gestión de productos:** registro, consulta, actualización y desactivación de productos.
-- **Control de inventarios:** seguimiento de entradas, salidas y existencias.
-- **Gestión de pedidos:** registro y seguimiento de pedidos de los clientes.
-- **Reportes:** consulta de información sobre ventas e inventarios.
-- **Alertas de inventario:** identificación de productos con existencias bajas.
+Desarrollar una aplicación web que permita mejorar los procesos de administración de productos, gestión de pedidos y control de inventario, aplicando herramientas modernas de desarrollo web y trabajo colaborativo.
 
 ## Tecnologías utilizadas
 
-- **ReactJS**  Desarrollo de interfaces gráficas. 
-- **JavaScript**  Lenguaje de programación del frontend. 
-- **Bootstrap** Diseño y estilos de la aplicación. 
-- **Node.js** Entorno de ejecución del backend. 
-- **Express** Desarrollo de la API REST. 
-- **MySQL** Gestión y almacenamiento de datos.
-- **Axios** Comunicación HTTP entre frontend y backend.
-- **React Router** Administración de rutas y navegación.
-- **Swagger** Documentación de los servicios de la API REST.
-- **Git y GitHub** Control de versiones y almacenamiento del código.
+- **React JS:** desarrollo de interfaces de usuario.
+- **JavaScript:** programación de funcionalidades.
+- **Vite:** entorno de desarrollo.
+- **Bootstrap:** diseño y estilos de la aplicación.
+- **React Router DOM:** navegación entre páginas.
+- **Git:** control de versiones.
+- **GitHub:** almacenamiento del código y trabajo colaborativo.
+- **LocalStorage:** almacenamiento local de información.
+
+## Funcionalidades del sistema
+
+El proyecto está organizado en las siguientes historias de usuario:
+
+### HU01 – Registro de productos
+Permite registrar nuevos productos con su información, categoría, precio y cantidad disponible.
+
+### HU02 – Consulta de productos
+Permite visualizar y consultar los productos registrados en el sistema.
+
+### HU03 – Actualización de productos
+Permite modificar la información de los productos existentes.
+
+### HU04 – Gestión de pedidos
+Permite registrar pedidos, seleccionar productos, calcular subtotales y totales, consultar detalles y actualizar el estado de los pedidos.
+
+### HU05 – Reportes de inventario
+Permite consultar indicadores del inventario, visualizar las existencias, identificar productos agotados o con stock bajo y aplicar filtros.
+
+
 
 ## Instalación y ejecución
 
-Para ejecutar el proyecto localmente se deben seguir estos pasos:
+Para ejecutar el proyecto localmente, se deben seguir estos pasos:
 
-**1. Clonar el repositorio**
+1. Clonar el repositorio:
 
-git clone https://github.com/TU-USUARIO/comercializadora-andina.git
+```bash
+git clone https://github.com/JMLopezE/comercializadora-andina.git
+```
 
-**2. Ingresar a la carpeta del frontend**
+2. Ingresar a la carpeta del proyecto:
 
-cd comercializadora-andina/frontend
+```bash
+cd comercializadora-andina
+```
 
-**3. Instalar las dependencias**
+3. Instalar las dependencias:
 
+```bash
 npm install
+```
 
-**4. Ejecutar la aplicación**
+4. Ejecutar el servidor de desarrollo:
 
+```bash
 npm run dev
+```
 
-**5. Abrir en el navegador**
+5. Abrir en el navegador la dirección que muestra la terminal, normalmente:
 
-http://localhost:5173/
+```text
+http://localhost:5173
+```
 
-## Usuarios del sistema
+## Repositorio
 
-La aplicación contempla dos tipos principales de usuarios:
+[Comercializadora Andina S.A.S. – GitHub](https://github.com/JMLopezE/comercializadora-andina)
 
-- **Administrador:** encargado de gestionar productos, inventarios, pedidos y reportes.
-- **Vendedor:** encargado de consultar productos, verificar existencias y registrar pedidos.
+## Autores
 
-## Estado actual del proyecto
+Julia Maria López Espinosa
 
-El desarrollo se encuentra en construcción.
+## Versión
 
-- [x] Creación del proyecto con React y Vite.
-- [x] Configuración de Bootstrap.
-- [x] Instalación de Axios y React Router.
-- [x] Diseño del panel principal.
-- [x] Configuración inicial de las rutas.
-- [ ] Desarrollo del módulo de productos.
-- [ ] Desarrollo del módulo de pedidos.
-- [ ] Implementación del backend con Node.js y Express.
-- [ ] Conexión con la base de datos MySQL.
-- [ ] Implementación de Context API y Hooks.
-- [ ] Documentación de la API REST con Swagger.
-- [ ] Pruebas y despliegue de la aplicación.
-
-## Información académica
-
-**Institución:** Corporación Universitaria Iberoamericana.
-
-**Facultad:** Ingeniería de Software.
-
-**Asignatura:** Electiva – Desarrollo de Aplicaciones Web.
-
-**Docente:** Diana Marcela Toquica Rodríguez.
-
-**Integrantes:**
-- Julia López.
-
-**Versión:** 1.0 – En desarrollo.
-
-
-*Proyecto académico orientado al desarrollo de soluciones web para la gestión empresarial.*
+V1.0
