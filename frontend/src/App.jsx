@@ -4,6 +4,7 @@ import './App.css';
 import Productos from './pages/productos/Productos';
 import ConsultaProductos from './pages/consultaProductos/ConsultaProductos';
 import ActualizarProductos from './pages/actualizarProductos/ActualizarProductos';
+import GestionPedidos from './pages/gestionPedidos/GestionPedidos';
 
 function Dashboard() {
   return (
@@ -117,7 +118,7 @@ function App() {
           <Routes>
             <Route path="/" element={<Dashboard />} />
             <Route path="/productos" element={<Productos />} />
-            <Route path="/pedidos" element={<Pedidos />} />
+            <Route path="/pedidos" element={<GestionPedidos />} />
             <Route path="/reportes" element={<Reportes />} />
             <Route path="/consulta-productos" element={<ConsultaProductos />} />
             <Route path="/actualizar-productos" element={<ActualizarProductos />} />
