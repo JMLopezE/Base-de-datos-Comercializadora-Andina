@@ -1,0 +1,37 @@
+
+.actualizar-productos {
+  width: 100%;
+}
+
+.actualizar-productos h2 {
+  color: #20364f;
+  font-weight: 700;
+}
+
+.actualizar-productos .card {
+  border-radius: 12px;
+}
+
+.actualizar-productos .card-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.actualizar-productos .card-body {
+  padding: 20px;
+}
+
+.actualizar-productos .form-control,
+.actualizar-productos .form-select {
+  padding: 10px;
+}
+
+.actualizar-productos .btn-primary {
+  background-color: #20364f;
+  border-color: #20364f;
+}
+
+.actualizar-productos .btn-primary:hover {
+  background-color: #3d6287;
+  border-color: #3d6287;
+}
